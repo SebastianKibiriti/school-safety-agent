@@ -1,0 +1,14 @@
+# Core MCP SDK
+mcp[cli]
+
+# Database and Search Drivers
+pymongo[srv]
+elasticsearch
+
+# Observability & Tracing
+openinference-instrumentation-vertexai
+opentelemetry-api
+opentelemetry-sdk
+
+# Environment utility
+python-dotenv
